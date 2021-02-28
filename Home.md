@@ -1,1 +1,1 @@
-Welcome to the InsertCreator wiki!
+Welcome to the german InsertCreator wiki!
